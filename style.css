@@ -2,12 +2,16 @@ body{
     background-color:gainsboro;
 }
 h1{
-    color: bisque;
+    color: rgb(245, 198, 140);
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     text-align: center;
 }
-p{
+.welcoom{
     color: brown;
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
+}
+p{
+    color: rgb(73, 14, 14);
+    font-family: 'Courier New', Courier, monospace;
 }
