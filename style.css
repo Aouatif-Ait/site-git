@@ -1,0 +1,13 @@
+body{
+    background-color:gainsboro;
+}
+h1{
+    color: bisque;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+}
+p{
+    color: brown;
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
